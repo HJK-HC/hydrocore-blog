@@ -1,0 +1,24 @@
+[[main]]
+  name = "Projects"
+  pageRef = "projects"
+  weight = 10
+
+[[main]]
+  name = "Research Areas"
+  pageRef = "areas"
+  weight = 20
+
+[[main]]
+  name = "Models"
+  pageRef = "models"
+  weight = 30
+
+[[main]]
+  name = "About"
+  pageRef = "about"
+  weight = 40
+
+[[footer]]
+  name = "hydrocore.co.kr"
+  url = "https://www.hydrocore.co.kr/"
+  weight = 10

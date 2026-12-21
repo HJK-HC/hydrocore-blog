@@ -1,0 +1,23 @@
+baseURL = "https://hjk-hc.github.io/hydrocore-blog/"
+theme = "blowfish"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+summaryLength = 0
+
+[pagination]
+  pagerSize = 20
+
+[taxonomies]
+  tag = "tags"
+  area = "areas"
+  model = "models"
+  region = "regions"
+  client = "clients"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5

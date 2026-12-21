@@ -1,0 +1,13 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "HydroCore Blog"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Watershed science for water quality, coasts and climate disasters — research notes from HydroCore, Seoul."
+  copyright = "© HydroCore Co., Ltd."
