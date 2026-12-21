@@ -1,0 +1,13 @@
+disabled = false
+locale = "ko"
+label = "한국어"
+weight = 2
+title = "하이드로코어 블로그"
+
+[params]
+  displayName = "한국어"
+  isoCode = "ko"
+  rtl = false
+  dateFormat = "2006년 1월 2일"
+  description = "수질, 연안, 기후재난을 위한 유역과학 — 하이드로코어 연구 노트"
+  copyright = "© ㈜하이드로코어"

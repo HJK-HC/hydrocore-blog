@@ -1,6 +1,7 @@
 baseURL = "https://hjk-hc.github.io/hydrocore-blog/"
 theme = "blowfish"
 defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
 summaryLength = 0
 
